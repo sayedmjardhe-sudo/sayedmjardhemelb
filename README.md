@@ -6,10 +6,10 @@ Melbourne-based science student combining **IT & data skills** with hands-on **o
 
 ### About me
 
-- 🎓 **Studying:** Bachelor of Science (Swinburne University of Technology) + Bachelor of Information Systems (Holmes Institute)
-- 🔬 **Background:** B.Sc. (Hons) Physics — strong quantitative and analytical foundation
+- 🎓 **Studying:**  Bachelor of Information Systems (Holmes Institute)
+- 🔬 **Background:** Bachelor of Science (Swinburne University of Technology) +B.Sc. (Hons) Physics — strong quantitative and analytical foundation
 - 🧰 **Comfortable across:** IT / data **and** operations / logistics
-- 🌱 **Currently learning:** Python, SQL 
+- 🌱 **Currently learning:** Python, SQL , C++
 - 📍 **Location:** Melbourne, VIC — valid Australian work rights
 
 ---
@@ -30,13 +30,27 @@ Melbourne-based science student combining **IT & data skills** with hands-on **o
 
 ---
 
+### 💻 Tech Experience 
+- **Operations Manager (Remote)** —  CBP Global Network   **(Aug 2025 – Present)**
+  
+- **Research & Development Analyst**  —  Teraquency Pty Ltd, Melbourne   **(May 2026 – Present)**
+
+---
+
 ### 🚚 Operations & logistics
 
 - Run a registered **courier & delivery business** (ABN) — route planning, scheduling, invoicing and record-keeping.
 - **Order-Picking Forklift (LO)** — assessed competent (WorkSafe Victoria). <!-- confirm your current licence validity -->
 - Set up and maintained **CRM and POS systems** for clients.
 - **Google — Foundations of Cybersecurity** (Coursera).
+- Prepare food to standard following hygiene, food-handling and safety procedures, working under time pressure in a team.
 
+---
+### 🚚 Operations & logistics experience
+- **Store Team Member**  —  Woolworths Group Limited, Melbourne   (Dec 2025 – Present)
+
+- **Delivery Driver / Courier (Self-Employed)**  —  Sole Trader (ABN), Melbourne   (Mar 2025 – Present)
+- **Cook** —   Hella Good, Melbourne  
 ---
 
 
@@ -48,8 +62,4 @@ Melbourne-based science student combining **IT & data skills** with hands-on **o
 
 ---
 
-### 📊 GitHub stats
 
-<!-- Replace <your-username> in BOTH links with your real GitHub username. -->
-![Sayed's GitHub stats](https://github-readme-stats.vercel.app/api?username=<sayedmjardhemelb>&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=<sayedmjardhemelb>&layout=compact&hide_border=true)
